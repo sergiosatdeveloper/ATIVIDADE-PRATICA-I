@@ -1,0 +1,87 @@
+/* ===== PADRÃO PARA FOTOS DE PERFIL ===== */
+
+/* Padrão para fotos de perfil principais */
+.foto-perfil {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Padrão para fotos de perfil em posts */
+.post-foto {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid #f0f0f0;
+}
+
+/* Tamanhos alternativos para diferentes contextos */
+.foto-perfil-grande {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 3px solid #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.foto-perfil-media {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.foto-perfil-pequena {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid #f0f0f0;
+}
+
+/* Garantia de qualidade para imagens */
+img {
+    max-width: 100%;
+    height: auto;
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+}
+
+/* Responsividade para diferentes tamanhos de tela */
+@media (max-width: 768px) {
+    .foto-perfil {
+        width: 45px;
+        height: 45px;
+    }
+    
+    .post-foto {
+        width: 35px;
+        height: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+    .foto-perfil {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .post-foto {
+        width: 30px;
+        height: 30px;
+    }
+}

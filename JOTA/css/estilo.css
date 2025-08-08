@@ -1,0 +1,178 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    display: flex;
+}
+
+/* Barra lateral vertical */
+.sidebar {
+    width: 60px;
+    background-color: white;
+    border-right: 1px solid #ccc;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+    box-sizing: border-box;
+}
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+.sidebar ul li {
+    width: 100%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.sidebar ul li a {
+    color: black;
+    font-size: 24px;
+    display: block;
+    width: 100%;
+    padding: 10px 0;
+    text-decoration: none;
+}
+.sidebar ul li a:hover {
+    background-color: #ddd;
+}
+
+/* Conteúdo principal */
+.main-content {
+    margin-left: 60px;
+    flex: 1;
+    max-width: 600px;
+    padding: 20px;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Cabeçalho de perfil */
+.perfil {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 15px;
+    border-bottom: 1px solid #ccc;
+}
+.foto-perfil {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.user-info {
+    display: flex;
+    flex-direction: column;
+}
+.user-info .nome {
+    font-weight: bold;
+    display: block;
+}
+.user-info .nick {
+    color: gray;
+    font-size: 14px;
+}
+.btn-editar {
+    margin-left: auto;
+    padding: 8px 15px;
+    background-color: black;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-editar:hover {
+    background-color: #333;
+}
+
+/* Formulário de postagem */
+.form-postagem {
+    display: flex;
+    padding: 15px;
+    background-color: white;
+    border-bottom: 1px solid #ccc;
+}
+.form-postagem input {
+    flex: 1;
+    padding: 10px;
+    margin-right: 10px;
+}
+.form-postagem button {
+    padding: 10px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.form-postagem button:hover {
+    background-color: #333;
+}
+
+/* Postagens */
+.postagens {
+    padding: 15px 0;
+}
+.post {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+.post-header {
+    display: flex;
+    align-items: center;
+}
+.post-header img.post-foto {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.conteudo {
+    margin: 10px 0;
+}
+.img-post {
+    display: none;
+}
+.interacoes {
+    display: flex;
+    gap: 15px;
+}
+.interacoes button {
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: gray;
+    font-size: 14px;
+}
+.interacoes button:hover {
+    color: black;
+}
+.interacoes i.fa-heart {
+    color: red;
+    margin-right: 5px;
+}
+.interacoes i.fa-comment {
+    color: gray;
+    margin-right: 5px;
+}
+.curtidas {
+    color: red;
+}
+.comentarios {
+    color: gray;
+}
